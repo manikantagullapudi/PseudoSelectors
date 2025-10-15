@@ -1,0 +1,40 @@
+body{
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+.container{
+    width: 1000px;
+    height: 500px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-left: 100px;
+}
+.child-1{
+    width: 200px;
+    height: 300px;
+    /* border: 2px solid; */
+    background-color: black;
+    color: white;
+}
+img{
+    width: 100%;
+    display: block;
+}
+p{
+    opacity: 0;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 125px;
+}
+.child-1:hover>img{
+    display: none;
+}
+.child-1:hover>p{
+    opacity: 1;
+ }
